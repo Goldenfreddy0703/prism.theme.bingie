@@ -1,0 +1,1274 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Prism theme for Bingie Mod. Hide sources by tag (gui/windows/filter_select.py). A selected tag is filtered OUT, hence the red cross. -->
+<window>
+	<defaultcontrol always="true">1000</defaultcontrol>
+	<coordinates>
+		<left>0</left>
+		<top>0</top>
+		<width>1920</width>
+		<height>1080</height>
+	</coordinates>
+	<controls>
+		<control type="group">
+			<left>0</left>
+			<top>0</top>
+			<width>1920</width>
+			<height>1080</height>
+			<animation effect="fade" start="0" end="100" time="250">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="150">WindowClose</animation>
+			<control type="image">
+				<left>0</left>
+				<top>0</top>
+				<width>1920</width>
+				<height>1080</height>
+				<texture>p_white.png</texture>
+				<colordiffuse>FF141414</colordiffuse>
+			</control>
+			<control type="label">
+				<left>100</left>
+				<top>50</top>
+				<width>1100</width>
+				<height>60</height>
+				<font>Bold46</font>
+				<textcolor>$INFO[Skin.String(GeneralTextColor)]</textcolor>
+				<align>left</align>
+				<aligny>center</aligny>
+				<scroll>true</scroll>
+				<label>$ADDON[plugin.video.prism 30618]</label>
+			</control>
+			<control type="image">
+				<left>0</left>
+				<top>132</top>
+				<width>1920</width>
+				<height>1</height>
+				<texture>p_white.png</texture>
+				<colordiffuse>33FFFFFF</colordiffuse>
+			</control>
+			<control type="image">
+				<left>0</left>
+				<top>966</top>
+				<width>1920</width>
+				<height>1</height>
+				<texture>p_white.png</texture>
+				<colordiffuse>33FFFFFF</colordiffuse>
+			</control>
+			<control type="label">
+				<left>116</left>
+				<top>156</top>
+				<width>417</width>
+				<height>40</height>
+				<font>Bold24</font>
+				<textcolor>$INFO[Skin.String(SpinnerTexture.Color)]</textcolor>
+				<align>left</align>
+				<aligny>center</aligny>
+				<scroll>true</scroll>
+				<label>$ADDON[plugin.video.prism 30619]</label>
+			</control>
+			<control type="list" id="1000">
+				<left>100</left>
+				<top>200</top>
+				<width>409</width>
+				<height>513</height>
+				<onup>9110</onup>
+				<ondown>2000</ondown>
+				<onleft>5000</onleft>
+				<onright>4000</onright>
+				<orientation>vertical</orientation>
+				<scrolltime tween="sine" easing="out">200</scrolltime>
+				<preloaditems>2</preloaditems>
+				<itemlayout height="57">
+					<control type="image">
+						<left>0</left>
+						<top>0</top>
+						<width>409</width>
+						<height>53</height>
+						<texture border="5">p_pill.png</texture>
+						<colordiffuse>40FF4B3E</colordiffuse>
+						<visible>String.IsEqual(ListItem.Property(value),True)</visible>
+					</control>
+					<control type="label">
+						<left>16</left>
+						<top>0</top>
+						<width>349</width>
+						<height>53</height>
+						<font>Reg23</font>
+						<textcolor>$INFO[Skin.String(GeneralTextColor)]</textcolor>
+						<align>left</align>
+						<aligny>center</aligny>
+						<label>$INFO[ListItem.Label]</label>
+						<visible>!String.IsEqual(ListItem.Property(value),True)</visible>
+					</control>
+					<control type="label">
+						<left>16</left>
+						<top>0</top>
+						<width>349</width>
+						<height>53</height>
+						<font>Bold24</font>
+						<textcolor>FFFF6B5E</textcolor>
+						<align>left</align>
+						<aligny>center</aligny>
+						<label>$INFO[ListItem.Label]</label>
+						<visible>String.IsEqual(ListItem.Property(value),True)</visible>
+					</control>
+					<control type="image">
+						<left>369</left>
+						<top>13</top>
+						<width>26</width>
+						<height>26</height>
+						<texture>p_cross.png</texture>
+						<colordiffuse>FFFF6B5E</colordiffuse>
+						<visible>String.IsEqual(ListItem.Property(value),True)</visible>
+					</control>
+				</itemlayout>
+				<focusedlayout height="57" condition="!Control.HasFocus(1000)">
+					<control type="image">
+						<left>0</left>
+						<top>0</top>
+						<width>409</width>
+						<height>53</height>
+						<texture border="5">p_pill.png</texture>
+						<colordiffuse>40FF4B3E</colordiffuse>
+						<visible>String.IsEqual(ListItem.Property(value),True)</visible>
+					</control>
+					<control type="label">
+						<left>16</left>
+						<top>0</top>
+						<width>349</width>
+						<height>53</height>
+						<font>Reg23</font>
+						<textcolor>$INFO[Skin.String(GeneralTextColor)]</textcolor>
+						<align>left</align>
+						<aligny>center</aligny>
+						<label>$INFO[ListItem.Label]</label>
+						<visible>!String.IsEqual(ListItem.Property(value),True)</visible>
+					</control>
+					<control type="label">
+						<left>16</left>
+						<top>0</top>
+						<width>349</width>
+						<height>53</height>
+						<font>Bold24</font>
+						<textcolor>FFFF6B5E</textcolor>
+						<align>left</align>
+						<aligny>center</aligny>
+						<label>$INFO[ListItem.Label]</label>
+						<visible>String.IsEqual(ListItem.Property(value),True)</visible>
+					</control>
+					<control type="image">
+						<left>369</left>
+						<top>13</top>
+						<width>26</width>
+						<height>26</height>
+						<texture>p_cross.png</texture>
+						<colordiffuse>FFFF6B5E</colordiffuse>
+						<visible>String.IsEqual(ListItem.Property(value),True)</visible>
+					</control>
+				</focusedlayout>
+				<focusedlayout height="57" condition="Control.HasFocus(1000)">
+					<control type="group">
+						<left>0</left>
+						<top>0</top>
+						<width>409</width>
+						<height>57</height>
+						<animation effect="zoom" start="93" end="100" center="auto" time="180" tween="cubic" easing="out">Focus</animation>
+						<control type="image">
+							<left>0</left>
+							<top>0</top>
+							<width>409</width>
+							<height>53</height>
+							<texture border="5">p_pill.png</texture>
+							<colordiffuse>FFB3B3B3</colordiffuse>
+						</control>
+						<control type="label">
+							<left>16</left>
+							<top>0</top>
+							<width>349</width>
+							<height>53</height>
+							<font>Reg23</font>
+							<textcolor>FF141414</textcolor>
+							<align>left</align>
+							<aligny>center</aligny>
+							<label>$INFO[ListItem.Label]</label>
+							<visible>!String.IsEqual(ListItem.Property(value),True)</visible>
+						</control>
+						<control type="label">
+							<left>16</left>
+							<top>0</top>
+							<width>349</width>
+							<height>53</height>
+							<font>Bold24</font>
+							<textcolor>FF141414</textcolor>
+							<align>left</align>
+							<aligny>center</aligny>
+							<label>$INFO[ListItem.Label]</label>
+							<visible>String.IsEqual(ListItem.Property(value),True)</visible>
+						</control>
+						<control type="image">
+							<left>369</left>
+							<top>13</top>
+							<width>26</width>
+							<height>26</height>
+							<texture>p_cross.png</texture>
+							<colordiffuse>FF141414</colordiffuse>
+							<visible>String.IsEqual(ListItem.Property(value),True)</visible>
+						</control>
+					</control>
+				</focusedlayout>
+			</control>
+			<control type="label">
+				<left>116</left>
+				<top>733</top>
+				<width>417</width>
+				<height>40</height>
+				<font>Bold24</font>
+				<textcolor>$INFO[Skin.String(SpinnerTexture.Color)]</textcolor>
+				<align>left</align>
+				<aligny>center</aligny>
+				<scroll>true</scroll>
+				<label>$ADDON[plugin.video.prism 30620]</label>
+			</control>
+			<control type="list" id="2000">
+				<left>100</left>
+				<top>777</top>
+				<width>409</width>
+				<height>171</height>
+				<onup>1000</onup>
+				<ondown>9100</ondown>
+				<onleft>5000</onleft>
+				<onright>7000</onright>
+				<orientation>vertical</orientation>
+				<scrolltime tween="sine" easing="out">200</scrolltime>
+				<preloaditems>2</preloaditems>
+				<itemlayout height="57">
+					<control type="image">
+						<left>0</left>
+						<top>0</top>
+						<width>409</width>
+						<height>53</height>
+						<texture border="5">p_pill.png</texture>
+						<colordiffuse>40FF4B3E</colordiffuse>
+						<visible>String.IsEqual(ListItem.Property(value),True)</visible>
+					</control>
+					<control type="label">
+						<left>16</left>
+						<top>0</top>
+						<width>349</width>
+						<height>53</height>
+						<font>Reg23</font>
+						<textcolor>$INFO[Skin.String(GeneralTextColor)]</textcolor>
+						<align>left</align>
+						<aligny>center</aligny>
+						<label>$INFO[ListItem.Label]</label>
+						<visible>!String.IsEqual(ListItem.Property(value),True)</visible>
+					</control>
+					<control type="label">
+						<left>16</left>
+						<top>0</top>
+						<width>349</width>
+						<height>53</height>
+						<font>Bold24</font>
+						<textcolor>FFFF6B5E</textcolor>
+						<align>left</align>
+						<aligny>center</aligny>
+						<label>$INFO[ListItem.Label]</label>
+						<visible>String.IsEqual(ListItem.Property(value),True)</visible>
+					</control>
+					<control type="image">
+						<left>369</left>
+						<top>13</top>
+						<width>26</width>
+						<height>26</height>
+						<texture>p_cross.png</texture>
+						<colordiffuse>FFFF6B5E</colordiffuse>
+						<visible>String.IsEqual(ListItem.Property(value),True)</visible>
+					</control>
+				</itemlayout>
+				<focusedlayout height="57" condition="!Control.HasFocus(2000)">
+					<control type="image">
+						<left>0</left>
+						<top>0</top>
+						<width>409</width>
+						<height>53</height>
+						<texture border="5">p_pill.png</texture>
+						<colordiffuse>40FF4B3E</colordiffuse>
+						<visible>String.IsEqual(ListItem.Property(value),True)</visible>
+					</control>
+					<control type="label">
+						<left>16</left>
+						<top>0</top>
+						<width>349</width>
+						<height>53</height>
+						<font>Reg23</font>
+						<textcolor>$INFO[Skin.String(GeneralTextColor)]</textcolor>
+						<align>left</align>
+						<aligny>center</aligny>
+						<label>$INFO[ListItem.Label]</label>
+						<visible>!String.IsEqual(ListItem.Property(value),True)</visible>
+					</control>
+					<control type="label">
+						<left>16</left>
+						<top>0</top>
+						<width>349</width>
+						<height>53</height>
+						<font>Bold24</font>
+						<textcolor>FFFF6B5E</textcolor>
+						<align>left</align>
+						<aligny>center</aligny>
+						<label>$INFO[ListItem.Label]</label>
+						<visible>String.IsEqual(ListItem.Property(value),True)</visible>
+					</control>
+					<control type="image">
+						<left>369</left>
+						<top>13</top>
+						<width>26</width>
+						<height>26</height>
+						<texture>p_cross.png</texture>
+						<colordiffuse>FFFF6B5E</colordiffuse>
+						<visible>String.IsEqual(ListItem.Property(value),True)</visible>
+					</control>
+				</focusedlayout>
+				<focusedlayout height="57" condition="Control.HasFocus(2000)">
+					<control type="group">
+						<left>0</left>
+						<top>0</top>
+						<width>409</width>
+						<height>57</height>
+						<animation effect="zoom" start="93" end="100" center="auto" time="180" tween="cubic" easing="out">Focus</animation>
+						<control type="image">
+							<left>0</left>
+							<top>0</top>
+							<width>409</width>
+							<height>53</height>
+							<texture border="5">p_pill.png</texture>
+							<colordiffuse>FFB3B3B3</colordiffuse>
+						</control>
+						<control type="label">
+							<left>16</left>
+							<top>0</top>
+							<width>349</width>
+							<height>53</height>
+							<font>Reg23</font>
+							<textcolor>FF141414</textcolor>
+							<align>left</align>
+							<aligny>center</aligny>
+							<label>$INFO[ListItem.Label]</label>
+							<visible>!String.IsEqual(ListItem.Property(value),True)</visible>
+						</control>
+						<control type="label">
+							<left>16</left>
+							<top>0</top>
+							<width>349</width>
+							<height>53</height>
+							<font>Bold24</font>
+							<textcolor>FF141414</textcolor>
+							<align>left</align>
+							<aligny>center</aligny>
+							<label>$INFO[ListItem.Label]</label>
+							<visible>String.IsEqual(ListItem.Property(value),True)</visible>
+						</control>
+						<control type="image">
+							<left>369</left>
+							<top>13</top>
+							<width>26</width>
+							<height>26</height>
+							<texture>p_cross.png</texture>
+							<colordiffuse>FF141414</colordiffuse>
+							<visible>String.IsEqual(ListItem.Property(value),True)</visible>
+						</control>
+					</control>
+				</focusedlayout>
+			</control>
+			<control type="image">
+				<left>523</left>
+				<top>156</top>
+				<width>1</width>
+				<height>792</height>
+				<texture>p_white.png</texture>
+				<colordiffuse>33FFFFFF</colordiffuse>
+			</control>
+			<control type="label">
+				<left>553</left>
+				<top>156</top>
+				<width>417</width>
+				<height>40</height>
+				<font>Bold24</font>
+				<textcolor>$INFO[Skin.String(SpinnerTexture.Color)]</textcolor>
+				<align>left</align>
+				<aligny>center</aligny>
+				<scroll>true</scroll>
+				<label>$ADDON[plugin.video.prism 30575]</label>
+			</control>
+			<control type="list" id="4000">
+				<left>537</left>
+				<top>200</top>
+				<width>409</width>
+				<height>171</height>
+				<onup>9110</onup>
+				<ondown>7000</ondown>
+				<onleft>1000</onleft>
+				<onright>3000</onright>
+				<orientation>vertical</orientation>
+				<scrolltime tween="sine" easing="out">200</scrolltime>
+				<preloaditems>2</preloaditems>
+				<itemlayout height="57">
+					<control type="image">
+						<left>0</left>
+						<top>0</top>
+						<width>409</width>
+						<height>53</height>
+						<texture border="5">p_pill.png</texture>
+						<colordiffuse>40FF4B3E</colordiffuse>
+						<visible>String.IsEqual(ListItem.Property(value),True)</visible>
+					</control>
+					<control type="label">
+						<left>16</left>
+						<top>0</top>
+						<width>349</width>
+						<height>53</height>
+						<font>Reg23</font>
+						<textcolor>$INFO[Skin.String(GeneralTextColor)]</textcolor>
+						<align>left</align>
+						<aligny>center</aligny>
+						<label>$INFO[ListItem.Label]</label>
+						<visible>!String.IsEqual(ListItem.Property(value),True)</visible>
+					</control>
+					<control type="label">
+						<left>16</left>
+						<top>0</top>
+						<width>349</width>
+						<height>53</height>
+						<font>Bold24</font>
+						<textcolor>FFFF6B5E</textcolor>
+						<align>left</align>
+						<aligny>center</aligny>
+						<label>$INFO[ListItem.Label]</label>
+						<visible>String.IsEqual(ListItem.Property(value),True)</visible>
+					</control>
+					<control type="image">
+						<left>369</left>
+						<top>13</top>
+						<width>26</width>
+						<height>26</height>
+						<texture>p_cross.png</texture>
+						<colordiffuse>FFFF6B5E</colordiffuse>
+						<visible>String.IsEqual(ListItem.Property(value),True)</visible>
+					</control>
+				</itemlayout>
+				<focusedlayout height="57" condition="!Control.HasFocus(4000)">
+					<control type="image">
+						<left>0</left>
+						<top>0</top>
+						<width>409</width>
+						<height>53</height>
+						<texture border="5">p_pill.png</texture>
+						<colordiffuse>40FF4B3E</colordiffuse>
+						<visible>String.IsEqual(ListItem.Property(value),True)</visible>
+					</control>
+					<control type="label">
+						<left>16</left>
+						<top>0</top>
+						<width>349</width>
+						<height>53</height>
+						<font>Reg23</font>
+						<textcolor>$INFO[Skin.String(GeneralTextColor)]</textcolor>
+						<align>left</align>
+						<aligny>center</aligny>
+						<label>$INFO[ListItem.Label]</label>
+						<visible>!String.IsEqual(ListItem.Property(value),True)</visible>
+					</control>
+					<control type="label">
+						<left>16</left>
+						<top>0</top>
+						<width>349</width>
+						<height>53</height>
+						<font>Bold24</font>
+						<textcolor>FFFF6B5E</textcolor>
+						<align>left</align>
+						<aligny>center</aligny>
+						<label>$INFO[ListItem.Label]</label>
+						<visible>String.IsEqual(ListItem.Property(value),True)</visible>
+					</control>
+					<control type="image">
+						<left>369</left>
+						<top>13</top>
+						<width>26</width>
+						<height>26</height>
+						<texture>p_cross.png</texture>
+						<colordiffuse>FFFF6B5E</colordiffuse>
+						<visible>String.IsEqual(ListItem.Property(value),True)</visible>
+					</control>
+				</focusedlayout>
+				<focusedlayout height="57" condition="Control.HasFocus(4000)">
+					<control type="group">
+						<left>0</left>
+						<top>0</top>
+						<width>409</width>
+						<height>57</height>
+						<animation effect="zoom" start="93" end="100" center="auto" time="180" tween="cubic" easing="out">Focus</animation>
+						<control type="image">
+							<left>0</left>
+							<top>0</top>
+							<width>409</width>
+							<height>53</height>
+							<texture border="5">p_pill.png</texture>
+							<colordiffuse>FFB3B3B3</colordiffuse>
+						</control>
+						<control type="label">
+							<left>16</left>
+							<top>0</top>
+							<width>349</width>
+							<height>53</height>
+							<font>Reg23</font>
+							<textcolor>FF141414</textcolor>
+							<align>left</align>
+							<aligny>center</aligny>
+							<label>$INFO[ListItem.Label]</label>
+							<visible>!String.IsEqual(ListItem.Property(value),True)</visible>
+						</control>
+						<control type="label">
+							<left>16</left>
+							<top>0</top>
+							<width>349</width>
+							<height>53</height>
+							<font>Bold24</font>
+							<textcolor>FF141414</textcolor>
+							<align>left</align>
+							<aligny>center</aligny>
+							<label>$INFO[ListItem.Label]</label>
+							<visible>String.IsEqual(ListItem.Property(value),True)</visible>
+						</control>
+						<control type="image">
+							<left>369</left>
+							<top>13</top>
+							<width>26</width>
+							<height>26</height>
+							<texture>p_cross.png</texture>
+							<colordiffuse>FF141414</colordiffuse>
+							<visible>String.IsEqual(ListItem.Property(value),True)</visible>
+						</control>
+					</control>
+				</focusedlayout>
+			</control>
+			<control type="label">
+				<left>553</left>
+				<top>391</top>
+				<width>417</width>
+				<height>40</height>
+				<font>Bold24</font>
+				<textcolor>$INFO[Skin.String(SpinnerTexture.Color)]</textcolor>
+				<align>left</align>
+				<aligny>center</aligny>
+				<scroll>true</scroll>
+				<label>$ADDON[plugin.video.prism 30847]</label>
+			</control>
+			<control type="list" id="7000">
+				<left>537</left>
+				<top>435</top>
+				<width>409</width>
+				<height>342</height>
+				<onup>4000</onup>
+				<ondown>9100</ondown>
+				<onleft>2000</onleft>
+				<onright>3000</onright>
+				<orientation>vertical</orientation>
+				<scrolltime tween="sine" easing="out">200</scrolltime>
+				<preloaditems>2</preloaditems>
+				<itemlayout height="57">
+					<control type="image">
+						<left>0</left>
+						<top>0</top>
+						<width>409</width>
+						<height>53</height>
+						<texture border="5">p_pill.png</texture>
+						<colordiffuse>40FF4B3E</colordiffuse>
+						<visible>String.IsEqual(ListItem.Property(value),True)</visible>
+					</control>
+					<control type="label">
+						<left>16</left>
+						<top>0</top>
+						<width>349</width>
+						<height>53</height>
+						<font>Reg23</font>
+						<textcolor>$INFO[Skin.String(GeneralTextColor)]</textcolor>
+						<align>left</align>
+						<aligny>center</aligny>
+						<label>$INFO[ListItem.Label]</label>
+						<visible>!String.IsEqual(ListItem.Property(value),True)</visible>
+					</control>
+					<control type="label">
+						<left>16</left>
+						<top>0</top>
+						<width>349</width>
+						<height>53</height>
+						<font>Bold24</font>
+						<textcolor>FFFF6B5E</textcolor>
+						<align>left</align>
+						<aligny>center</aligny>
+						<label>$INFO[ListItem.Label]</label>
+						<visible>String.IsEqual(ListItem.Property(value),True)</visible>
+					</control>
+					<control type="image">
+						<left>369</left>
+						<top>13</top>
+						<width>26</width>
+						<height>26</height>
+						<texture>p_cross.png</texture>
+						<colordiffuse>FFFF6B5E</colordiffuse>
+						<visible>String.IsEqual(ListItem.Property(value),True)</visible>
+					</control>
+				</itemlayout>
+				<focusedlayout height="57" condition="!Control.HasFocus(7000)">
+					<control type="image">
+						<left>0</left>
+						<top>0</top>
+						<width>409</width>
+						<height>53</height>
+						<texture border="5">p_pill.png</texture>
+						<colordiffuse>40FF4B3E</colordiffuse>
+						<visible>String.IsEqual(ListItem.Property(value),True)</visible>
+					</control>
+					<control type="label">
+						<left>16</left>
+						<top>0</top>
+						<width>349</width>
+						<height>53</height>
+						<font>Reg23</font>
+						<textcolor>$INFO[Skin.String(GeneralTextColor)]</textcolor>
+						<align>left</align>
+						<aligny>center</aligny>
+						<label>$INFO[ListItem.Label]</label>
+						<visible>!String.IsEqual(ListItem.Property(value),True)</visible>
+					</control>
+					<control type="label">
+						<left>16</left>
+						<top>0</top>
+						<width>349</width>
+						<height>53</height>
+						<font>Bold24</font>
+						<textcolor>FFFF6B5E</textcolor>
+						<align>left</align>
+						<aligny>center</aligny>
+						<label>$INFO[ListItem.Label]</label>
+						<visible>String.IsEqual(ListItem.Property(value),True)</visible>
+					</control>
+					<control type="image">
+						<left>369</left>
+						<top>13</top>
+						<width>26</width>
+						<height>26</height>
+						<texture>p_cross.png</texture>
+						<colordiffuse>FFFF6B5E</colordiffuse>
+						<visible>String.IsEqual(ListItem.Property(value),True)</visible>
+					</control>
+				</focusedlayout>
+				<focusedlayout height="57" condition="Control.HasFocus(7000)">
+					<control type="group">
+						<left>0</left>
+						<top>0</top>
+						<width>409</width>
+						<height>57</height>
+						<animation effect="zoom" start="93" end="100" center="auto" time="180" tween="cubic" easing="out">Focus</animation>
+						<control type="image">
+							<left>0</left>
+							<top>0</top>
+							<width>409</width>
+							<height>53</height>
+							<texture border="5">p_pill.png</texture>
+							<colordiffuse>FFB3B3B3</colordiffuse>
+						</control>
+						<control type="label">
+							<left>16</left>
+							<top>0</top>
+							<width>349</width>
+							<height>53</height>
+							<font>Reg23</font>
+							<textcolor>FF141414</textcolor>
+							<align>left</align>
+							<aligny>center</aligny>
+							<label>$INFO[ListItem.Label]</label>
+							<visible>!String.IsEqual(ListItem.Property(value),True)</visible>
+						</control>
+						<control type="label">
+							<left>16</left>
+							<top>0</top>
+							<width>349</width>
+							<height>53</height>
+							<font>Bold24</font>
+							<textcolor>FF141414</textcolor>
+							<align>left</align>
+							<aligny>center</aligny>
+							<label>$INFO[ListItem.Label]</label>
+							<visible>String.IsEqual(ListItem.Property(value),True)</visible>
+						</control>
+						<control type="image">
+							<left>369</left>
+							<top>13</top>
+							<width>26</width>
+							<height>26</height>
+							<texture>p_cross.png</texture>
+							<colordiffuse>FF141414</colordiffuse>
+							<visible>String.IsEqual(ListItem.Property(value),True)</visible>
+						</control>
+					</control>
+				</focusedlayout>
+			</control>
+			<control type="image">
+				<left>960</left>
+				<top>156</top>
+				<width>1</width>
+				<height>792</height>
+				<texture>p_white.png</texture>
+				<colordiffuse>33FFFFFF</colordiffuse>
+			</control>
+			<control type="label">
+				<left>990</left>
+				<top>156</top>
+				<width>417</width>
+				<height>40</height>
+				<font>Bold24</font>
+				<textcolor>$INFO[Skin.String(SpinnerTexture.Color)]</textcolor>
+				<align>left</align>
+				<aligny>center</aligny>
+				<scroll>true</scroll>
+				<label>$ADDON[plugin.video.prism 30621]</label>
+			</control>
+			<control type="list" id="3000">
+				<left>974</left>
+				<top>200</top>
+				<width>409</width>
+				<height>741</height>
+				<onup>9110</onup>
+				<ondown>9100</ondown>
+				<onleft>4000</onleft>
+				<onright>5000</onright>
+				<orientation>vertical</orientation>
+				<scrolltime tween="sine" easing="out">200</scrolltime>
+				<preloaditems>2</preloaditems>
+				<itemlayout height="57">
+					<control type="image">
+						<left>0</left>
+						<top>0</top>
+						<width>409</width>
+						<height>53</height>
+						<texture border="5">p_pill.png</texture>
+						<colordiffuse>40FF4B3E</colordiffuse>
+						<visible>String.IsEqual(ListItem.Property(value),True)</visible>
+					</control>
+					<control type="label">
+						<left>16</left>
+						<top>0</top>
+						<width>349</width>
+						<height>53</height>
+						<font>Reg23</font>
+						<textcolor>$INFO[Skin.String(GeneralTextColor)]</textcolor>
+						<align>left</align>
+						<aligny>center</aligny>
+						<label>$INFO[ListItem.Label]</label>
+						<visible>!String.IsEqual(ListItem.Property(value),True)</visible>
+					</control>
+					<control type="label">
+						<left>16</left>
+						<top>0</top>
+						<width>349</width>
+						<height>53</height>
+						<font>Bold24</font>
+						<textcolor>FFFF6B5E</textcolor>
+						<align>left</align>
+						<aligny>center</aligny>
+						<label>$INFO[ListItem.Label]</label>
+						<visible>String.IsEqual(ListItem.Property(value),True)</visible>
+					</control>
+					<control type="image">
+						<left>369</left>
+						<top>13</top>
+						<width>26</width>
+						<height>26</height>
+						<texture>p_cross.png</texture>
+						<colordiffuse>FFFF6B5E</colordiffuse>
+						<visible>String.IsEqual(ListItem.Property(value),True)</visible>
+					</control>
+				</itemlayout>
+				<focusedlayout height="57" condition="!Control.HasFocus(3000)">
+					<control type="image">
+						<left>0</left>
+						<top>0</top>
+						<width>409</width>
+						<height>53</height>
+						<texture border="5">p_pill.png</texture>
+						<colordiffuse>40FF4B3E</colordiffuse>
+						<visible>String.IsEqual(ListItem.Property(value),True)</visible>
+					</control>
+					<control type="label">
+						<left>16</left>
+						<top>0</top>
+						<width>349</width>
+						<height>53</height>
+						<font>Reg23</font>
+						<textcolor>$INFO[Skin.String(GeneralTextColor)]</textcolor>
+						<align>left</align>
+						<aligny>center</aligny>
+						<label>$INFO[ListItem.Label]</label>
+						<visible>!String.IsEqual(ListItem.Property(value),True)</visible>
+					</control>
+					<control type="label">
+						<left>16</left>
+						<top>0</top>
+						<width>349</width>
+						<height>53</height>
+						<font>Bold24</font>
+						<textcolor>FFFF6B5E</textcolor>
+						<align>left</align>
+						<aligny>center</aligny>
+						<label>$INFO[ListItem.Label]</label>
+						<visible>String.IsEqual(ListItem.Property(value),True)</visible>
+					</control>
+					<control type="image">
+						<left>369</left>
+						<top>13</top>
+						<width>26</width>
+						<height>26</height>
+						<texture>p_cross.png</texture>
+						<colordiffuse>FFFF6B5E</colordiffuse>
+						<visible>String.IsEqual(ListItem.Property(value),True)</visible>
+					</control>
+				</focusedlayout>
+				<focusedlayout height="57" condition="Control.HasFocus(3000)">
+					<control type="group">
+						<left>0</left>
+						<top>0</top>
+						<width>409</width>
+						<height>57</height>
+						<animation effect="zoom" start="93" end="100" center="auto" time="180" tween="cubic" easing="out">Focus</animation>
+						<control type="image">
+							<left>0</left>
+							<top>0</top>
+							<width>409</width>
+							<height>53</height>
+							<texture border="5">p_pill.png</texture>
+							<colordiffuse>FFB3B3B3</colordiffuse>
+						</control>
+						<control type="label">
+							<left>16</left>
+							<top>0</top>
+							<width>349</width>
+							<height>53</height>
+							<font>Reg23</font>
+							<textcolor>FF141414</textcolor>
+							<align>left</align>
+							<aligny>center</aligny>
+							<label>$INFO[ListItem.Label]</label>
+							<visible>!String.IsEqual(ListItem.Property(value),True)</visible>
+						</control>
+						<control type="label">
+							<left>16</left>
+							<top>0</top>
+							<width>349</width>
+							<height>53</height>
+							<font>Bold24</font>
+							<textcolor>FF141414</textcolor>
+							<align>left</align>
+							<aligny>center</aligny>
+							<label>$INFO[ListItem.Label]</label>
+							<visible>String.IsEqual(ListItem.Property(value),True)</visible>
+						</control>
+						<control type="image">
+							<left>369</left>
+							<top>13</top>
+							<width>26</width>
+							<height>26</height>
+							<texture>p_cross.png</texture>
+							<colordiffuse>FF141414</colordiffuse>
+							<visible>String.IsEqual(ListItem.Property(value),True)</visible>
+						</control>
+					</control>
+				</focusedlayout>
+			</control>
+			<control type="image">
+				<left>1397</left>
+				<top>156</top>
+				<width>1</width>
+				<height>792</height>
+				<texture>p_white.png</texture>
+				<colordiffuse>33FFFFFF</colordiffuse>
+			</control>
+			<control type="label">
+				<left>1427</left>
+				<top>156</top>
+				<width>417</width>
+				<height>40</height>
+				<font>Bold24</font>
+				<textcolor>$INFO[Skin.String(SpinnerTexture.Color)]</textcolor>
+				<align>left</align>
+				<aligny>center</aligny>
+				<scroll>true</scroll>
+				<label>$ADDON[plugin.video.prism 30608]</label>
+			</control>
+			<control type="list" id="5000">
+				<left>1411</left>
+				<top>200</top>
+				<width>409</width>
+				<height>741</height>
+				<onup>9110</onup>
+				<ondown>9100</ondown>
+				<onleft>3000</onleft>
+				<onright>1000</onright>
+				<orientation>vertical</orientation>
+				<scrolltime tween="sine" easing="out">200</scrolltime>
+				<preloaditems>2</preloaditems>
+				<itemlayout height="57">
+					<control type="image">
+						<left>0</left>
+						<top>0</top>
+						<width>409</width>
+						<height>53</height>
+						<texture border="5">p_pill.png</texture>
+						<colordiffuse>40FF4B3E</colordiffuse>
+						<visible>String.IsEqual(ListItem.Property(value),True)</visible>
+					</control>
+					<control type="label">
+						<left>16</left>
+						<top>0</top>
+						<width>349</width>
+						<height>53</height>
+						<font>Reg23</font>
+						<textcolor>$INFO[Skin.String(GeneralTextColor)]</textcolor>
+						<align>left</align>
+						<aligny>center</aligny>
+						<label>$INFO[ListItem.Label]</label>
+						<visible>!String.IsEqual(ListItem.Property(value),True)</visible>
+					</control>
+					<control type="label">
+						<left>16</left>
+						<top>0</top>
+						<width>349</width>
+						<height>53</height>
+						<font>Bold24</font>
+						<textcolor>FFFF6B5E</textcolor>
+						<align>left</align>
+						<aligny>center</aligny>
+						<label>$INFO[ListItem.Label]</label>
+						<visible>String.IsEqual(ListItem.Property(value),True)</visible>
+					</control>
+					<control type="image">
+						<left>369</left>
+						<top>13</top>
+						<width>26</width>
+						<height>26</height>
+						<texture>p_cross.png</texture>
+						<colordiffuse>FFFF6B5E</colordiffuse>
+						<visible>String.IsEqual(ListItem.Property(value),True)</visible>
+					</control>
+				</itemlayout>
+				<focusedlayout height="57" condition="!Control.HasFocus(5000)">
+					<control type="image">
+						<left>0</left>
+						<top>0</top>
+						<width>409</width>
+						<height>53</height>
+						<texture border="5">p_pill.png</texture>
+						<colordiffuse>40FF4B3E</colordiffuse>
+						<visible>String.IsEqual(ListItem.Property(value),True)</visible>
+					</control>
+					<control type="label">
+						<left>16</left>
+						<top>0</top>
+						<width>349</width>
+						<height>53</height>
+						<font>Reg23</font>
+						<textcolor>$INFO[Skin.String(GeneralTextColor)]</textcolor>
+						<align>left</align>
+						<aligny>center</aligny>
+						<label>$INFO[ListItem.Label]</label>
+						<visible>!String.IsEqual(ListItem.Property(value),True)</visible>
+					</control>
+					<control type="label">
+						<left>16</left>
+						<top>0</top>
+						<width>349</width>
+						<height>53</height>
+						<font>Bold24</font>
+						<textcolor>FFFF6B5E</textcolor>
+						<align>left</align>
+						<aligny>center</aligny>
+						<label>$INFO[ListItem.Label]</label>
+						<visible>String.IsEqual(ListItem.Property(value),True)</visible>
+					</control>
+					<control type="image">
+						<left>369</left>
+						<top>13</top>
+						<width>26</width>
+						<height>26</height>
+						<texture>p_cross.png</texture>
+						<colordiffuse>FFFF6B5E</colordiffuse>
+						<visible>String.IsEqual(ListItem.Property(value),True)</visible>
+					</control>
+				</focusedlayout>
+				<focusedlayout height="57" condition="Control.HasFocus(5000)">
+					<control type="group">
+						<left>0</left>
+						<top>0</top>
+						<width>409</width>
+						<height>57</height>
+						<animation effect="zoom" start="93" end="100" center="auto" time="180" tween="cubic" easing="out">Focus</animation>
+						<control type="image">
+							<left>0</left>
+							<top>0</top>
+							<width>409</width>
+							<height>53</height>
+							<texture border="5">p_pill.png</texture>
+							<colordiffuse>FFB3B3B3</colordiffuse>
+						</control>
+						<control type="label">
+							<left>16</left>
+							<top>0</top>
+							<width>349</width>
+							<height>53</height>
+							<font>Reg23</font>
+							<textcolor>FF141414</textcolor>
+							<align>left</align>
+							<aligny>center</aligny>
+							<label>$INFO[ListItem.Label]</label>
+							<visible>!String.IsEqual(ListItem.Property(value),True)</visible>
+						</control>
+						<control type="label">
+							<left>16</left>
+							<top>0</top>
+							<width>349</width>
+							<height>53</height>
+							<font>Bold24</font>
+							<textcolor>FF141414</textcolor>
+							<align>left</align>
+							<aligny>center</aligny>
+							<label>$INFO[ListItem.Label]</label>
+							<visible>String.IsEqual(ListItem.Property(value),True)</visible>
+						</control>
+						<control type="image">
+							<left>369</left>
+							<top>13</top>
+							<width>26</width>
+							<height>26</height>
+							<texture>p_cross.png</texture>
+							<colordiffuse>FF141414</colordiffuse>
+							<visible>String.IsEqual(ListItem.Property(value),True)</visible>
+						</control>
+					</control>
+				</focusedlayout>
+			</control>
+			<control type="grouplist" id="9100">
+				<left>100</left>
+				<top>984</top>
+				<width>1720</width>
+				<height>62</height>
+				<orientation>horizontal</orientation>
+				<itemgap>16</itemgap>
+				<align>left</align>
+				<usecontrolcoords>true</usecontrolcoords>
+				<control type="group">
+					<width>300</width>
+					<height>62</height>
+					<visible>String.IsEqual(Window().Property(profile.catalog),anime)</visible>
+					<control type="button" id="6105">
+						<left>0</left>
+						<top>0</top>
+						<width>300</width>
+						<height>62</height>
+						<texturefocus border="5" colordiffuse="FFB3B3B3">p_pill.png</texturefocus>
+						<texturenofocus border="5" colordiffuse="FF1F1F1F">p_pill.png</texturenofocus>
+						<label>$ADDON[plugin.video.prism 30942]</label>
+						<font>Bold27</font>
+						<align>center</align>
+						<aligny>center</aligny>
+						<textoffsetx>0</textoffsetx>
+						<textcolor>CCFFFFFF</textcolor>
+						<focusedcolor>FF141414</focusedcolor>
+						<onup>1000</onup>
+						<ondown>9110</ondown>
+						<onleft>6001</onleft>
+						<onright condition="String.IsEqual(Window().Property(profile.catalog),anime)">6106</onright>
+						<onright>6104</onright>
+					</control>
+				</control>
+				<control type="group">
+					<width>300</width>
+					<height>62</height>
+					<visible>String.IsEqual(Window().Property(profile.catalog),anime)</visible>
+					<control type="button" id="6106">
+						<left>0</left>
+						<top>0</top>
+						<width>300</width>
+						<height>62</height>
+						<texturefocus border="5" colordiffuse="FFB3B3B3">p_pill.png</texturefocus>
+						<texturenofocus border="5" colordiffuse="FF1F1F1F">p_pill.png</texturenofocus>
+						<label>$ADDON[plugin.video.prism 30943]</label>
+						<font>Bold27</font>
+						<align>center</align>
+						<aligny>center</aligny>
+						<textoffsetx>0</textoffsetx>
+						<textcolor>CCFFFFFF</textcolor>
+						<focusedcolor>FF141414</focusedcolor>
+						<onup>1000</onup>
+						<ondown>9110</ondown>
+						<onleft condition="String.IsEqual(Window().Property(profile.catalog),anime)">6105</onleft>
+						<onleft>6001</onleft>
+						<onright>6104</onright>
+					</control>
+				</control>
+				<control type="group">
+					<width>300</width>
+					<height>62</height>
+					<control type="button" id="6104">
+						<left>0</left>
+						<top>0</top>
+						<width>300</width>
+						<height>62</height>
+						<texturefocus border="5" colordiffuse="FFB3B3B3">p_pill.png</texturefocus>
+						<texturenofocus border="5" colordiffuse="FF1F1F1F">p_pill.png</texturenofocus>
+						<label>$ADDON[plugin.video.prism 30835]</label>
+						<font>Bold27</font>
+						<align>center</align>
+						<aligny>center</aligny>
+						<textoffsetx>0</textoffsetx>
+						<textcolor>CCFFFFFF</textcolor>
+						<focusedcolor>FF141414</focusedcolor>
+						<onup>1000</onup>
+						<ondown>9110</ondown>
+						<onleft condition="String.IsEqual(Window().Property(profile.catalog),anime)">6106</onleft>
+						<onleft condition="String.IsEqual(Window().Property(profile.catalog),anime)">6105</onleft>
+						<onleft>6001</onleft>
+						<onright>6001</onright>
+					</control>
+				</control>
+				<control type="group">
+					<width>300</width>
+					<height>62</height>
+					<control type="button" id="6001">
+						<left>0</left>
+						<top>0</top>
+						<width>300</width>
+						<height>62</height>
+						<texturefocus border="5" colordiffuse="FFB3B3B3">p_pill.png</texturefocus>
+						<texturenofocus border="5" colordiffuse="FF1F1F1F">p_pill.png</texturenofocus>
+						<label>$ADDON[plugin.video.prism 30459]</label>
+						<font>Bold27</font>
+						<align>center</align>
+						<aligny>center</aligny>
+						<textoffsetx>0</textoffsetx>
+						<textcolor>CCFFFFFF</textcolor>
+						<focusedcolor>FF141414</focusedcolor>
+						<onup>1000</onup>
+						<ondown>9110</ondown>
+						<onleft>6104</onleft>
+						<onright condition="String.IsEqual(Window().Property(profile.catalog),anime)">6105</onright>
+						<onright condition="String.IsEqual(Window().Property(profile.catalog),anime)">6106</onright>
+						<onright>6104</onright>
+					</control>
+				</control>
+			</control>
+			<control type="grouplist" id="9110">
+				<left>1276</left>
+				<top>52</top>
+				<width>556</width>
+				<height>62</height>
+				<orientation>horizontal</orientation>
+				<itemgap>12</itemgap>
+				<usecontrolcoords>true</usecontrolcoords>
+				<control type="group">
+					<width>170</width>
+					<height>62</height>
+					<control type="button" id="6101">
+						<left>0</left>
+						<top>0</top>
+						<width>170</width>
+						<height>52</height>
+						<texturefocus border="5" colordiffuse="FFB3B3B3">p_pill.png</texturefocus>
+						<texturenofocus/>
+						<label>$ADDON[plugin.video.prism 30833]</label>
+						<font>Bold27</font>
+						<align>center</align>
+						<aligny>center</aligny>
+						<textoffsetx>0</textoffsetx>
+						<textcolor>CCFFFFFF</textcolor>
+						<focusedcolor>FF141414</focusedcolor>
+						<onup>9100</onup>
+						<ondown>1000</ondown>
+						<onleft>6103</onleft>
+						<onright>6102</onright>
+					</control>
+					<control type="image">
+						<left>20</left>
+						<top>57</top>
+						<width>130</width>
+						<height>5</height>
+						<texture>p_white.png</texture>
+						<colordiffuse>$INFO[Skin.String(SpinnerTexture.Color)]</colordiffuse>
+						<visible>String.IsEqual(Window().Property(profile.catalog.movie.active),True)</visible>
+					</control>
+				</control>
+				<control type="group">
+					<width>190</width>
+					<height>62</height>
+					<control type="button" id="6102">
+						<left>0</left>
+						<top>0</top>
+						<width>190</width>
+						<height>52</height>
+						<texturefocus border="5" colordiffuse="FFB3B3B3">p_pill.png</texturefocus>
+						<texturenofocus/>
+						<label>$ADDON[plugin.video.prism 30834]</label>
+						<font>Bold27</font>
+						<align>center</align>
+						<aligny>center</aligny>
+						<textoffsetx>0</textoffsetx>
+						<textcolor>CCFFFFFF</textcolor>
+						<focusedcolor>FF141414</focusedcolor>
+						<onup>9100</onup>
+						<ondown>1000</ondown>
+						<onleft>6101</onleft>
+						<onright>6103</onright>
+					</control>
+					<control type="image">
+						<left>20</left>
+						<top>57</top>
+						<width>150</width>
+						<height>5</height>
+						<texture>p_white.png</texture>
+						<colordiffuse>$INFO[Skin.String(SpinnerTexture.Color)]</colordiffuse>
+						<visible>String.IsEqual(Window().Property(profile.catalog.tv.active),True)</visible>
+					</control>
+				</control>
+				<control type="group">
+					<width>160</width>
+					<height>62</height>
+					<control type="button" id="6103">
+						<left>0</left>
+						<top>0</top>
+						<width>160</width>
+						<height>52</height>
+						<texturefocus border="5" colordiffuse="FFB3B3B3">p_pill.png</texturefocus>
+						<texturenofocus/>
+						<label>$ADDON[plugin.video.prism 30494]</label>
+						<font>Bold27</font>
+						<align>center</align>
+						<aligny>center</aligny>
+						<textoffsetx>0</textoffsetx>
+						<textcolor>CCFFFFFF</textcolor>
+						<focusedcolor>FF141414</focusedcolor>
+						<onup>9100</onup>
+						<ondown>1000</ondown>
+						<onleft>6102</onleft>
+						<onright>6101</onright>
+					</control>
+					<control type="image">
+						<left>20</left>
+						<top>57</top>
+						<width>120</width>
+						<height>5</height>
+						<texture>p_white.png</texture>
+						<colordiffuse>$INFO[Skin.String(SpinnerTexture.Color)]</colordiffuse>
+						<visible>String.IsEqual(Window().Property(profile.catalog.anime.active),True)</visible>
+					</control>
+				</control>
+			</control>
+		</control>
+	</controls>
+</window>

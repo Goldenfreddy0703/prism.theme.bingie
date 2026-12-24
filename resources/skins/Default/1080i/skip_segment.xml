@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Prism theme for Bingie Mod. Skip intro/recap/credits/preview (gui/windows/skip_segment.py). 3014 time until it goes away. -->
+<window>
+	<defaultcontrol always="true">3001</defaultcontrol>
+	<onload>Dialog.Close(fullscreeninfo,true)</onload>
+	<onload>Dialog.Close(videoosd,true)</onload>
+	<coordinates>
+		<left>0</left>
+		<top>0</top>
+		<width>1920</width>
+		<height>1080</height>
+	</coordinates>
+	<controls>
+		<control type="group">
+			<left>1460</left>
+			<top>908</top>
+			<width>400</width>
+			<height>66</height>
+			<animation type="WindowOpen">
+				<effect type="fade" start="0" end="100" time="300"/>
+				<effect type="slide" start="0,40" end="0,0" time="350" tween="cubic" easing="out"/>
+			</animation>
+			<animation type="WindowClose">
+				<effect type="fade" start="100" end="0" time="150"/>
+				<effect type="slide" start="0,0" end="0,20" time="150"/>
+			</animation>
+			<control type="image">
+				<left>0</left>
+				<top>0</top>
+				<width>322</width>
+				<height>62</height>
+				<texture>p_white.png</texture>
+				<colordiffuse>D9141414</colordiffuse>
+			</control>
+			<control type="button" id="3001">
+				<left>0</left>
+				<top>0</top>
+				<width>322</width>
+				<height>62</height>
+				<texturefocus border="5" colordiffuse="FFB3B3B3">p_pill.png</texturefocus>
+				<texturenofocus/>
+				<label>$INFO[Window().Property(skip.label)]</label>
+				<font>Bold27</font>
+				<align>left</align>
+				<aligny>center</aligny>
+				<textcolor>$INFO[Skin.String(GeneralTextColor)]</textcolor>
+				<focusedcolor>FF141414</focusedcolor>
+				<onup>3002</onup>
+				<ondown>3002</ondown>
+				<onleft>3002</onleft>
+				<onright>3002</onright>
+				<textoffsetx>62</textoffsetx>
+			</control>
+			<control type="image">
+				<left>18</left>
+				<top>16</top>
+				<width>30</width>
+				<height>30</height>
+				<texture>p_skip.png</texture>
+				<colordiffuse>FF141414</colordiffuse>
+				<visible>Control.HasFocus(3001)</visible>
+			</control>
+			<control type="image">
+				<left>18</left>
+				<top>16</top>
+				<width>30</width>
+				<height>30</height>
+				<texture>p_skip.png</texture>
+				<colordiffuse>$INFO[Skin.String(GeneralTextColor)]</colordiffuse>
+				<visible>!Control.HasFocus(3001)</visible>
+			</control>
+			<control type="image">
+				<left>0</left>
+				<top>0</top>
+				<width>322</width>
+				<height>62</height>
+				<texture border="10">bingie/border/slimframefo.png</texture>
+				<colordiffuse>B3FFFFFF</colordiffuse>
+			</control>
+			<control type="image">
+				<left>334</left>
+				<top>0</top>
+				<width>66</width>
+				<height>62</height>
+				<texture>p_white.png</texture>
+				<colordiffuse>D9141414</colordiffuse>
+			</control>
+			<control type="button" id="3002">
+				<left>334</left>
+				<top>0</top>
+				<width>66</width>
+				<height>62</height>
+				<texturefocus border="5" colordiffuse="FFB3B3B3">p_pill.png</texturefocus>
+				<texturenofocus/>
+				<label></label>
+				<font>Bold27</font>
+				<align>center</align>
+				<aligny>center</aligny>
+				<textoffsetx>0</textoffsetx>
+				<textcolor>$INFO[Skin.String(GeneralTextColor)]</textcolor>
+				<focusedcolor>FF141414</focusedcolor>
+				<onup>3001</onup>
+				<ondown>3001</ondown>
+				<onleft>3001</onleft>
+				<onright>3001</onright>
+			</control>
+			<control type="image">
+				<left>352</left>
+				<top>16</top>
+				<width>30</width>
+				<height>30</height>
+				<texture>p_cross.png</texture>
+				<colordiffuse>FF141414</colordiffuse>
+				<visible>Control.HasFocus(3002)</visible>
+			</control>
+			<control type="image">
+				<left>352</left>
+				<top>16</top>
+				<width>30</width>
+				<height>30</height>
+				<texture>p_cross.png</texture>
+				<colordiffuse>$INFO[Skin.String(GeneralTextColor)]</colordiffuse>
+				<visible>!Control.HasFocus(3002)</visible>
+			</control>
+			<control type="image">
+				<left>334</left>
+				<top>0</top>
+				<width>66</width>
+				<height>62</height>
+				<texture border="10">bingie/border/slimframefo.png</texture>
+				<colordiffuse>B3FFFFFF</colordiffuse>
+			</control>
+			<control type="progress" id="3014">
+				<left>0</left>
+				<top>62</top>
+				<width>322</width>
+				<height>4</height>
+				<texturebg colordiffuse="33FFFFFF">p_white.png</texturebg>
+				<lefttexture/>
+				<midtexture colordiffuse="$INFO[Skin.String(SpinnerTexture.Color)]">p_white.png</midtexture>
+				<righttexture/>
+				<overlaytexture/>
+				<reveal>true</reveal>
+			</control>
+		</control>
+	</controls>
+</window>

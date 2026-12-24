@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Prism theme for Bingie Mod. Next episode prompt (gui/windows/still_watching.py). 3014 countdown bar. -->
+<window>
+	<defaultcontrol always="true">3001</defaultcontrol>
+	<onload>Dialog.Close(fullscreeninfo,true)</onload>
+	<onload>Dialog.Close(videoosd,true)</onload>
+	<coordinates>
+		<left>0</left>
+		<top>0</top>
+		<width>1920</width>
+		<height>1080</height>
+	</coordinates>
+	<controls>
+		<control type="group">
+			<left>0</left>
+			<top>0</top>
+			<width>1920</width>
+			<height>270</height>
+			<animation type="WindowOpen">
+				<effect type="fade" start="0" end="100" time="300"/>
+				<effect type="slide" start="0,-60" end="0,0" time="350" tween="cubic" easing="out"/>
+			</animation>
+			<animation type="WindowClose">
+				<effect type="fade" start="100" end="0" time="150"/>
+				<effect type="slide" start="0,0" end="0,-30" time="150"/>
+			</animation>
+			<control type="image">
+				<left>0</left>
+				<top>0</top>
+				<width>1920</width>
+				<height>270</height>
+				<texture>p_fade_top.png</texture>
+				<colordiffuse>FF000000</colordiffuse>
+			</control>
+			<control type="group">
+				<left>60</left>
+				<top>50</top>
+				<width>272</width>
+				<height>159</height>
+				<animation type="WindowOpen">
+					<effect type="fade" start="0" end="100" time="300" delay="120"/>
+					<effect type="slide" start="-40,0" end="0,0" time="400" delay="120" tween="cubic" easing="out"/>
+				</animation>
+				<control type="image">
+					<left>0</left>
+					<top>0</top>
+					<width>272</width>
+					<height>153</height>
+					<aspectratio>scale</aspectratio>
+					<texture background="true">$INFO[Window().Property(item.art.thumb)]</texture>
+					<fadetime>300</fadetime>
+					<visible>!String.IsEmpty(Window().Property(item.art.thumb))</visible>
+				</control>
+				<control type="image">
+					<left>0</left>
+					<top>0</top>
+					<width>272</width>
+					<height>153</height>
+					<aspectratio>scale</aspectratio>
+					<texture background="true">$INFO[Window().Property(item.art.landscape)]</texture>
+					<fadetime>300</fadetime>
+					<visible>String.IsEmpty(Window().Property(item.art.thumb)) + !String.IsEmpty(Window().Property(item.art.landscape))</visible>
+				</control>
+				<control type="image">
+					<left>0</left>
+					<top>0</top>
+					<width>272</width>
+					<height>153</height>
+					<aspectratio>scale</aspectratio>
+					<texture background="true">$INFO[Window().Property(item.art.fanart)]</texture>
+					<fadetime>300</fadetime>
+					<visible>String.IsEmpty(Window().Property(item.art.thumb)) + String.IsEmpty(Window().Property(item.art.landscape)) + !String.IsEmpty(Window().Property(item.art.fanart))</visible>
+				</control>
+				<control type="progress" id="3014">
+					<left>0</left>
+					<top>153</top>
+					<width>272</width>
+					<height>6</height>
+					<texturebg colordiffuse="33FFFFFF">p_white.png</texturebg>
+					<lefttexture/>
+					<midtexture colordiffuse="$INFO[Skin.String(SpinnerTexture.Color)]">p_white.png</midtexture>
+					<righttexture/>
+					<overlaytexture/>
+					<reveal>true</reveal>
+				</control>
+			</control>
+			<control type="group">
+				<left>360</left>
+				<top>46</top>
+				<width>612</width>
+				<height>163</height>
+				<animation type="WindowOpen">
+					<effect type="fade" start="0" end="100" time="300" delay="200"/>
+					<effect type="slide" start="-60,0" end="0,0" time="400" delay="200" tween="cubic" easing="out"/>
+				</animation>
+				<control type="label">
+					<left>0</left>
+					<top>0</top>
+					<width>612</width>
+					<height>34</height>
+					<font>Reg23</font>
+					<textcolor>CCFFFFFF</textcolor>
+					<align>left</align>
+					<aligny>center</aligny>
+					<label>[COLOR $INFO[Skin.String(SpinnerTexture.Color)]]$ADDON[plugin.video.prism 30559][/COLOR]</label>
+					<visible>!Integer.IsGreater(Player.TimeRemaining,59)</visible>
+				</control>
+				<control type="label">
+					<left>0</left>
+					<top>0</top>
+					<width>612</width>
+					<height>34</height>
+					<font>Reg23</font>
+					<textcolor>$INFO[Skin.String(SpinnerTexture.Color)]</textcolor>
+					<align>left</align>
+					<aligny>center</aligny>
+					<label>$ADDON[plugin.video.prism 30210]</label>
+					<visible>Integer.IsGreater(Player.TimeRemaining,59)</visible>
+				</control>
+				<control type="label">
+					<left>0</left>
+					<top>30</top>
+					<width>612</width>
+					<height>46</height>
+					<font>Bold32</font>
+					<textcolor>$INFO[Skin.String(GeneralTextColor)]</textcolor>
+					<align>left</align>
+					<aligny>center</aligny>
+					<scroll>true</scroll>
+					<label>$INFO[Window().Property(item.info.title)]</label>
+				</control>
+				<control type="label">
+					<left>0</left>
+					<top>76</top>
+					<width>612</width>
+					<height>34</height>
+					<font>Reg23</font>
+					<textcolor>CCFFFFFF</textcolor>
+					<align>left</align>
+					<aligny>center</aligny>
+					<label>$INFO[Window().Property(item.info.season),S]$INFO[Window().Property(item.info.episode), · E,   ]$INFO[Window().Property(item.info.tvshowtitle)]</label>
+					<visible>!String.IsEmpty(Window().Property(item.info.tvshowtitle))</visible>
+				</control>
+				<control type="button" id="3001">
+					<left>0</left>
+					<top>113</top>
+					<width>196</width>
+					<height>50</height>
+					<texturefocus border="5" colordiffuse="FFB3B3B3">p_pill.png</texturefocus>
+					<texturenofocus border="5" colordiffuse="FF1F1F1F">p_pill.png</texturenofocus>
+					<label>$ADDON[plugin.video.prism 30560]</label>
+					<font>Reg23</font>
+					<align>center</align>
+					<aligny>center</aligny>
+					<textoffsetx>0</textoffsetx>
+					<textcolor>$INFO[Skin.String(GeneralTextColor)]</textcolor>
+					<focusedcolor>FF141414</focusedcolor>
+					<onup>3003</onup>
+					<ondown>3002</ondown>
+					<onleft>3003</onleft>
+					<onright>3002</onright>
+				</control>
+				<control type="button" id="3002">
+					<left>208</left>
+					<top>113</top>
+					<width>196</width>
+					<height>50</height>
+					<texturefocus border="5" colordiffuse="FFB3B3B3">p_pill.png</texturefocus>
+					<texturenofocus border="5" colordiffuse="FF1F1F1F">p_pill.png</texturenofocus>
+					<label>$ADDON[plugin.video.prism 30820]</label>
+					<font>Reg23</font>
+					<align>center</align>
+					<aligny>center</aligny>
+					<textoffsetx>0</textoffsetx>
+					<textcolor>$INFO[Skin.String(GeneralTextColor)]</textcolor>
+					<focusedcolor>FF141414</focusedcolor>
+					<onup>3001</onup>
+					<ondown>3003</ondown>
+					<onleft>3001</onleft>
+					<onright>3003</onright>
+				</control>
+				<control type="button" id="3003">
+					<left>416</left>
+					<top>113</top>
+					<width>196</width>
+					<height>50</height>
+					<texturefocus border="5" colordiffuse="FFB3B3B3">p_pill.png</texturefocus>
+					<texturenofocus border="5" colordiffuse="FF1F1F1F">p_pill.png</texturenofocus>
+					<label>$ADDON[plugin.video.prism 30821]</label>
+					<font>Reg23</font>
+					<align>center</align>
+					<aligny>center</aligny>
+					<textoffsetx>0</textoffsetx>
+					<textcolor>$INFO[Skin.String(GeneralTextColor)]</textcolor>
+					<focusedcolor>FF141414</focusedcolor>
+					<onup>3002</onup>
+					<ondown>3001</ondown>
+					<onleft>3002</onleft>
+					<onright>3001</onright>
+				</control>
+			</control>
+		</control>
+	</controls>
+</window>
