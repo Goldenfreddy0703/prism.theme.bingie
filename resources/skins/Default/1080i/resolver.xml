@@ -229,7 +229,7 @@
 					<textcolor>80FFFFFF</textcolor>
 					<align>left</align>
 					<aligny>center</aligny>
-					<label>$INFO[Window().Property(source_provider)]   ·   [CAPITALIZE]$INFO[Window().Property(source_type)][/CAPITALIZE]$INFO[Window().Property(source_size),   ·   ]</label>
+					<label>$INFO[Window().Property(source_provider)]   ·   [CAPITALIZE]$INFO[Window().Property(source_type)][/CAPITALIZE]$INFO[Window().Property(source_size),   ·   ]$INFO[Window().Property(seeds),   ·   ,  $ADDON[plugin.video.prism 30486]]</label>
 					<visible>!String.IsEmpty(Window().Property(source.icon))</visible>
 				</control>
 				<control type="label">
@@ -241,7 +241,7 @@
 					<textcolor>80FFFFFF</textcolor>
 					<align>left</align>
 					<aligny>center</aligny>
-					<label>$INFO[Window().Property(source_provider)]   ·   [CAPITALIZE]$INFO[Window().Property(source_type)][/CAPITALIZE]$INFO[Window().Property(source_size),   ·   ]</label>
+					<label>$INFO[Window().Property(source_provider)]   ·   [CAPITALIZE]$INFO[Window().Property(source_type)][/CAPITALIZE]$INFO[Window().Property(source_size),   ·   ]$INFO[Window().Property(seeds),   ·   ,  $ADDON[plugin.video.prism 30486]]</label>
 					<visible>String.IsEmpty(Window().Property(source.icon))</visible>
 				</control>
 				<control type="image">
