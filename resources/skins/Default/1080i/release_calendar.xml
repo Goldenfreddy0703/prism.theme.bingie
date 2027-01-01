@@ -69,7 +69,7 @@
 					<aligny>center</aligny>
 					<textcolor>$INFO[Skin.String(GeneralTextColor)]</textcolor>
 					<focusedcolor>FF141414</focusedcolor>
-					<onleft>4005</onleft>
+					<onleft>4006</onleft>
 					<onright>3002</onright>
 					<onup>1000</onup>
 					<ondown>2000</ondown>
@@ -286,6 +286,35 @@
 					<textcolor>$INFO[Skin.String(GeneralTextColor)]</textcolor>
 					<focusedcolor>FF141414</focusedcolor>
 					<onleft>4004</onleft>
+					<onright>4006</onright>
+					<onup>1000</onup>
+					<ondown>2000</ondown>
+				</control>
+			</control>
+			<control type="group">
+				<width>170</width>
+				<height>52</height>
+				<control type="image">
+					<left>0</left>
+					<top>0</top>
+					<width>170</width>
+					<height>52</height>
+					<texture border="5">p_box.png</texture>
+					<colordiffuse>FF1F1F1F</colordiffuse>
+					<visible>!String.IsEmpty(Window().Property(calendar.choices))</visible>
+				</control>
+				<control type="button" id="4006"><textoffsetx>4</textoffsetx>
+					<width>170</width>
+					<height>52</height>
+					<texturefocus border="5" colordiffuse="FFB3B3B3">p_pill.png</texturefocus>
+					<texturenofocus/>
+					<label>$ADDON[plugin.video.prism 31549]$INFO[Window().Property(calendar.choices), (,)]</label>
+					<font>Reg26</font>
+					<align>center</align>
+					<aligny>center</aligny>
+					<textcolor>$INFO[Skin.String(GeneralTextColor)]</textcolor>
+					<focusedcolor>FF141414</focusedcolor>
+					<onleft>4005</onleft>
 					<onright>3001</onright>
 					<onup>1000</onup>
 					<ondown>2000</ondown>

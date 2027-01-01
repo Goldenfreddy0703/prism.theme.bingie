@@ -419,7 +419,7 @@
 								<width>332</width>
 								<height>54</height>
 								<font>Reg26</font>
-								<textcolor>CCFFFFFF</textcolor>
+								<textcolor>FF141414</textcolor>
 								<align>left</align>
 								<aligny>center</aligny>
 								<label>$INFO[ListItem.Label]</label>
@@ -431,7 +431,7 @@
 								<width>332</width>
 								<height>54</height>
 								<font>Bold27</font>
-								<textcolor>$INFO[Skin.String(GeneralTextColor)]</textcolor>
+								<textcolor>FF141414</textcolor>
 								<align>left</align>
 								<aligny>center</aligny>
 								<label>$INFO[ListItem.Label]</label>
@@ -443,7 +443,7 @@
 								<width>30</width>
 								<height>30</height>
 								<texture>p_tick.png</texture>
-								<colordiffuse>$INFO[Skin.String(SpinnerTexture.Color)]</colordiffuse>
+								<colordiffuse>FF141414</colordiffuse>
 								<visible>String.IsEqual(ListItem.Property(value),True)</visible>
 							</control>
 						</control>
@@ -593,7 +593,7 @@
 								<width>332</width>
 								<height>54</height>
 								<font>Reg26</font>
-								<textcolor>CCFFFFFF</textcolor>
+								<textcolor>FF141414</textcolor>
 								<align>left</align>
 								<aligny>center</aligny>
 								<label>$INFO[ListItem.Label]</label>
@@ -605,7 +605,7 @@
 								<width>332</width>
 								<height>54</height>
 								<font>Bold27</font>
-								<textcolor>$INFO[Skin.String(GeneralTextColor)]</textcolor>
+								<textcolor>FF141414</textcolor>
 								<align>left</align>
 								<aligny>center</aligny>
 								<label>$INFO[ListItem.Label]</label>
@@ -617,7 +617,7 @@
 								<width>30</width>
 								<height>30</height>
 								<texture>p_tick.png</texture>
-								<colordiffuse>$INFO[Skin.String(SpinnerTexture.Color)]</colordiffuse>
+								<colordiffuse>FF141414</colordiffuse>
 								<visible>String.IsEqual(ListItem.Property(value),True)</visible>
 							</control>
 						</control>
@@ -767,7 +767,7 @@
 								<width>348</width>
 								<height>54</height>
 								<font>Reg26</font>
-								<textcolor>CCFFFFFF</textcolor>
+								<textcolor>FF141414</textcolor>
 								<align>left</align>
 								<aligny>center</aligny>
 								<label>$INFO[ListItem.Label]</label>
@@ -779,7 +779,7 @@
 								<width>348</width>
 								<height>54</height>
 								<font>Bold27</font>
-								<textcolor>$INFO[Skin.String(GeneralTextColor)]</textcolor>
+								<textcolor>FF141414</textcolor>
 								<align>left</align>
 								<aligny>center</aligny>
 								<label>$INFO[ListItem.Label]</label>
@@ -791,7 +791,7 @@
 								<width>30</width>
 								<height>30</height>
 								<texture>p_tick.png</texture>
-								<colordiffuse>$INFO[Skin.String(SpinnerTexture.Color)]</colordiffuse>
+								<colordiffuse>FF141414</colordiffuse>
 								<visible>String.IsEqual(ListItem.Property(value),True)</visible>
 							</control>
 						</control>

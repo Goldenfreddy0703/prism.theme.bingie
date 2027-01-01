@@ -27,13 +27,13 @@ Black screens, bold titles, white frames around the selected row and red progres
 Every window Prism can theme is included:
 
 - **Playback:** `get_sources.xml`, `persistent_background.xml`, `resolver.xml`, `source_select.xml`, `manual_caching.xml`, `playing_next.xml`, `skip_outro.xml`, `skip_segment.xml`, `still_watching.xml`
-- **Library:** `library_select.xml`, `library_filter.xml`, `release_calendar.xml`, `rating.xml`
+- **Library:** `library_select.xml`, `library_filter.xml`, `release_calendar.xml`, `calendar_filter.xml`, `rating.xml`
 - **Settings:** `sort_select.xml`, `filter_select.xml`, `locale_select.xml`, `color_picker.xml`
 - **Tools:** `provider_packages.xml`, `configure_provider_package.xml`, `download_manager.xml`, `download_file_picker.xml`, `release_notes.xml`, `auth_progress.xml`
 
 ## Requirements
 
-- **Prism 5.0.96** or newer
+- **Prism 5.0.96** or newer. The Filter button in the release calendar needs Prism 5.2.15
 - **Bingie Mod** as your active Kodi skin. The theme uses the skin's own fonts, colours and images, so it looks wrong on any other skin.
 
 ## Install
